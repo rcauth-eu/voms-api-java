@@ -54,7 +54,7 @@ SPDX-License-Identifier: Apache-2.0
     <jcip.version>1.0</jcip.version>
     <bc.version>1.80</bc.version>
 
-    <maven.compiler.release>17</maven.compiler.release>
+    <maven.compiler.release>11</maven.compiler.release>
 
     <!-- properties -->
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
@@ -131,7 +131,7 @@ SPDX-License-Identifier: Apache-2.0
         <artifactId>maven-compiler-plugin</artifactId>
         <version>${plugin.compiler.version}</version>
         <configuration>
-          <release>17</release>
+          <release>11</release>
           <showDeprecation>true</showDeprecation>
           <showWarnings>true</showWarnings>
         </configuration>
@@ -195,7 +195,7 @@ SPDX-License-Identifier: Apache-2.0
         <artifactId>maven-javadoc-plugin</artifactId>
         <version>${plugin.javadoc.version}</version>
         <configuration>
-          <source>17</source>
+          <source>11</source>
           <outputDirectory>${project.build.directory}/javadoc</outputDirectory>
         </configuration>
         <executions>
